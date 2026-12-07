@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none">
+  <defs>
+    <linearGradient id="pwud-grad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4F46E5"/>
+      <stop offset="55%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="36" height="36" rx="10" fill="url(#pwud-grad)"/>
+  <rect x="9" y="9" width="9" height="9" rx="2.2" fill="#fff" fill-opacity=".96"/>
+  <rect x="22" y="9" width="9" height="9" rx="2.2" fill="#fff" fill-opacity=".72"/>
+  <rect x="9" y="22" width="9" height="9" rx="2.2" fill="#fff" fill-opacity=".72"/>
+  <rect x="22" y="22" width="9" height="9" rx="2.2" fill="#fff" fill-opacity=".96"/>
+  <path d="m24.6 26.5 1.4 1.4 2.6-2.8" stroke="#4F46E5" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
